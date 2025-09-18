@@ -34,7 +34,7 @@ function numberToRoman(num) {
         },
         {
             value: 10,
-            numeral: 'x'
+            numeral: 'X'
         },
         {
             value: 9,
@@ -45,11 +45,11 @@ function numberToRoman(num) {
             numeral: 'V'
         },
         {
-            value: 5,
+            value: 4,
             numeral: 'IV'
         },
         {
-            value: 5,
+            value: 1,
             numeral: 'I'
         },
     ]
