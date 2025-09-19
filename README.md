@@ -1,5 +1,8 @@
 # Roman Numeral Converter
 
+![Roman Numeral Converter Example](./roman-numeral.png)
+
+
 **Year:** 2025  
 **Category:** JavaScript  
 **Type:** Loops & Mapping  
